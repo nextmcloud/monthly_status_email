@@ -7,6 +7,7 @@ declare(strict_types=1);
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
+style('monthly_status_email', 'monthly_status_email-personalSettings');
 script('monthly_status_email', 'monthly_status_email-personalSettings');
 ?>
 <div id="monthly-notifications-settings"></div>
